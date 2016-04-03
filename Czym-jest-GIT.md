@@ -42,6 +42,6 @@ Jest to na tyle złożone zagadnienie, że będzie omówione na jednym ze spotka
 ## 5. Co dalej?
 
 W następnych wpisach poruszone zostaną tematy:
-- pracy z programem Tortoise GIT
+- równologłej pracy w serwisie Github (forki i pull requesty) - [[Github]]
+- pracy z programem Tortoise GIT - [[Tortoise GIT]]
 - pracy z repozytorium w Visual Studio 2015
-- równologłej pracy w serwisie Github (forki i pull requesty)
