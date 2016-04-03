@@ -6,7 +6,7 @@ https://tortoisegit.org/download/
 
 ## 1. Klonowanie
 
-Po zainstalowaniu programu wchodzimy na stronę repozytorium (najlepiej na swojego forka) i kopiujemy adres z wyróżnionego poniżej pola:
+Po zainstalowaniu programu wchodzimy na stronę repozytorium (najlepiej na swojego forka - [[Github]]) i kopiujemy adres z wyróżnionego poniżej pola:
 
 ![Adres repoztorium](images/git/adres.jpg)
 
